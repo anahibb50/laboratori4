@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Laboratio2_Anahi_Berru"
+rootProject.name = "RDA1-Laboratori3_BerruJaraMsaquizaPineroYanez"
 include(":app")
