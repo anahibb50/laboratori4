@@ -11,7 +11,13 @@ fun main(){
     println("--- Datos Iniciales Cargados ---")
 
     val TaxRate=0.15
-    val totalPriceWithTax=unitPrice*(1+TaxRate)
+    val inputUsuario: String? = "No quiero pagar"
+
+    val precio = inputUsuario?.toDoubleOrNull() ?: 0.0
+    val totalPriceWithTax = precio * (1 + TaxRate)
+
+    println(totalPriceWithTax)
+
 
     // 3. Uso del Operador Elvis (?:)
     // Si productDescription es null, se asigna el texto de la derecha.
